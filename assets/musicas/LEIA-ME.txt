@@ -1,0 +1,3 @@
+Coloque sua musica nesta pasta com o nome musica.mp3.
+O jogo usa assets/musicas/musica.mp3 por padrao.
+Voce tambem pode escolher um arquivo de audio pelo botao MP3 no jogo.

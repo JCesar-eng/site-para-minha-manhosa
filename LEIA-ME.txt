@@ -1,0 +1,9 @@
+O jogo funciona em computadores e celulares. Para personalizar:
+
+- Coloque as fotos em assets/fotos/ (por exemplo: foto1.jpg, foto2.jpg e foto3.jpg).
+- Coloque a musica em assets/musicas/musica.mp3.
+- Edite nomes, textos, fotos e musica no inicio do arquivo script.js.
+- Os caminhos das fotos e da musica tambem podem ser alterados nessa configuracao.
+
+No celular, toque nos botoes e nos pontos brilhantes dos cenarios. O botao MP3
+permite escolher uma musica diretamente do aparelho.

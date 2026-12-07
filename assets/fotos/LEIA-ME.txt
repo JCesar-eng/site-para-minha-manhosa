@@ -1,0 +1,3 @@
+Coloque suas fotos nesta pasta.
+Os caminhos padrao sao assets/fotos/foto1.jpg, foto2.jpg e foto3.jpg.
+Para adicionar ou trocar fotos, edite o campo "foto" correspondente no inicio de script.js.

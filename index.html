@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>O Universo de Nós Dois</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="bg"></canvas>
+
+<section id="intro" class="screen on">
+  <h1 id="titulo"></h1>
+  <p id="frase"></p>
+  <button id="entrar" class="btn big">Entrar no nosso universo</button>
+</section>
+
+<section id="hub" class="screen">
+  <h2>Para onde vamos?</h2>
+  <div class="portais">
+    <button class="portal" data-cena="quarto"><canvas width="160" height="90"></canvas><span>Nosso Refúgio</span></button>
+    <button class="portal" data-cena="jardim"><canvas width="160" height="90"></canvas><span>Nossas Lembranças</span></button>
+    <button class="portal" data-cena="ceu"><canvas width="160" height="90"></canvas><span>Museu do Nosso Amor</span></button>
+  </div>
+  <button id="btnCarta" class="btn"></button>
+  <button id="inicio" class="btn ghost">← Início</button>
+</section>
+
+<section id="cena" class="screen">
+  <h2 id="cenaTitulo"></h2>
+  <div id="stage"><canvas id="cv" width="160" height="90"></canvas><div id="spots"></div><div id="nomesCeu"></div></div>
+  <p id="legenda"></p>
+  <button id="voltar" class="btn ghost">← Voltar</button>
+</section>
+
+<div id="modal"><div class="card"><button class="x" id="fechar" aria-label="Fechar">×</button><img id="mImg" alt=""><h3 id="mT"></h3><p id="mP"></p><small id="mD"></small></div></div>
+
+<div id="env">
+  <div class="envelope"><div class="flap"></div><div class="front"></div><div class="seal">♥</div></div>
+  <div class="letter"><div id="cartaTxt"></div><button class="x" id="fechaCarta" aria-label="Fechar">×</button></div>
+</div>
+
+<div id="audioBar">
+  <button id="mus" title="Música">♪</button>
+  <input id="vol" type="range" min="0" max="1" step=".05" value=".5" aria-label="Volume">
+  <label class="mini" title="Usar um MP3 do seu aparelho">MP3<input id="file" type="file" accept="audio/*" hidden></label>
+  <button id="som" title="Sons de clique">🔔</button>
+</div>
+<audio id="aud" loop></audio>
+<div id="fade"></div>
+<script src="script.js"></script>
+</body>
+</html>
